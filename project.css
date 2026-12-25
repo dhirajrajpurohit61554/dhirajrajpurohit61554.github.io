@@ -1,0 +1,305 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+header {
+  background-image:
+    linear-gradient(to left, transparent 45%, rgb(255, 255, 255) 90%),
+    url("buliding.jpg");
+  background-size: cover;
+  position: relative;
+  background:
+    linear-gradient(to bottom, transparent 45%, #9dd6d1 90%),
+    url("buliding.jpg");
+  background-size: cover;
+
+  height: 1000px;
+}
+
+header img {
+  height: 90px;
+  padding-left: 25px;
+  padding-top: 15px;
+  padding-right: 15rem;
+  position: absolute;
+}
+
+.option {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  font-family: "Oxanium", sans-serif;
+  font-weight: 700;
+  font-size: 17px;
+  margin-left: 13rem;
+  padding-top: 3rem;
+  position: relative;
+}
+.option a {
+  text-decoration: none;
+  color: #111;
+  padding: 10px 0;
+  font-size: 17px;
+  transition: color 0.3s;
+}
+
+.option a.active,
+.option a:hover {
+  transform: translateY(-2px) scale(1);
+  color: #0f766e;
+  cursor: pointer;
+}
+
+.underline {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  background: #008f87;
+  transition:
+    transform 0.3 ease,
+    width 0.3 ease;
+}
+
+#button1 {
+  width: 150px;
+  height: 40px;
+  backdrop-filter: blur(30px);
+  background: transparent;
+  border: 1px solid #005964;
+  border-radius: 8px;
+  font-family: "Oxanium", sans-serif;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#heading {
+  font-size: 55px;
+  font-family: "Oxanium", sans-serif;
+  font-weight: 750;
+  margin-top: 5rem;
+  padding-left: 5px;
+  color: #095758;
+}
+#heading-1 {
+  font-size: 22px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  padding-left: 10px;
+  padding-top: 10px;
+  color: #000000;
+}
+
+#heading-2 {
+  height: 45px;
+  width: 150px;
+  margin-left: 10px;
+  margin-top: 2rem;
+  background-color: #07656f;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: 500;
+}
+
+/* second part--- */
+
+.sec-header {
+  width: 100%;
+  height: 620px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to top, transparent, #9dd6d1);
+  z-index: -3;
+}
+
+.build-1 {
+  height: 100px;
+  width: 100px;
+  border-radius: 45px;
+  object-fit: cover;
+  border: 3px solid #007aae;
+  /* box-shadow: 0px 10px 80px #69d2ff; */
+}
+.build-2 {
+  height: 100px;
+  width: 100px;
+  border-radius: 45px;
+  object-fit: cover;
+  border: 3px solid #007aae;
+  /* box-shadow: 0px 5px 30px #69d2ff; */
+  right: -150px;
+  top: -110px;
+}
+
+.building img {
+  position: relative;
+  height: 250px;
+  width: 300px;
+}
+
+.building {
+  width: 450px;
+  height: 300px;
+  margin-right: 3rem;
+  margin-bottom: 5rem;
+}
+
+.estate {
+  width: 450px;
+  height: 360px;
+}
+
+.estate h1 {
+  z-index: 3;
+  font-family: "Oxanium", sans-serif;
+  font-weight: 650;
+  font-size: 35px;
+  color: #04343c;
+}
+.estate h3 {
+  font-size: 15px;
+  color: #04343c;
+  margin-top: 10px;
+}
+
+.estate p {
+  margin-bottom: 2rem;
+  margin-top: 1rem;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  font-size: 18px;
+  color: rgb(89, 89, 89);
+}
+
+.estate button {
+  height: 15%;
+  width: 30%;
+  border: 1px solid #04343c;
+  border-radius: 17px;
+  background-color: #82d4f7;
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+}
+
+/* third-PART-------------- */
+
+.icons {
+  width: 100%;
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url(light-blue.jpg);
+  background-size: cover;
+  backdrop-filter: blur(50%);
+}
+
+.One {
+  width: 20%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 30px;
+}
+
+.icons img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+.icons a {
+  font-size: 14px;
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+  color: #4a4848;
+}
+
+.icons a:hover {
+  color: #008f87;
+  cursor: pointer;
+}
+
+.icons img {
+  color: #008f87;
+  cursor: pointer;
+}
+
+@media (max-width: 868px) {
+  .icons {
+    flex-wrap: nowrap;
+    gap: 40px 10px;
+  }
+  .One {
+    width: 45px;
+  }
+}
+
+/* fourth-part......... */
+
+.maping {
+  height: 400px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  text-align: center;
+  flex-direction: column;
+  padding-top: 3rem;
+  font-family: "Oxanium", sans-serif;
+  font-weight: 750;
+}
+
+.map-1 {
+  height: 100px;
+  width: 100%;
+  font-size: 21px;
+color: #005198;
+}
+
+.map-1 h4 {
+  font-size: 15px;
+color: #009aae;
+}
+
+.blueprint {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.blueprint #mg1 {
+  transition: transform 0.6s ease-in-out;
+}
+.blueprint #mg1:hover {
+  transform: scale3d(1.1, 1.1, 1);
+  cursor: pointer;
+}
+.blueprint #mg2 {
+  transition: transform 0.6s ease-in-out;
+}
+.blueprint #mg2:hover {
+  transform: scale3d(1.1, 1.1, 1);
+  cursor: pointer;
+}
+.blueprint #mg3 {
+  transition: transform 0.6s ease-in-out;
+}
+.blueprint #mg3:hover {
+  transform: scale3d(1.1, 1.1, 1);
+  cursor: pointer;
+}
+.blueprint img {
+  height: 177px;
+  width: 300px;
+  object-fit: cover;
+}
